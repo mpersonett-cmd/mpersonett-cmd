@@ -1,83 +1,49 @@
-Mark Personett
+# Mark Personett
 
-Technology executive with 20+ years of experience leading enterprise infrastructure, cloud platforms, technology operations, and organizational transformation across healthcare, higher education, SaaS, cloud services, and regulated industries.
+Technology executive and SRE and platform leader with 20+ years in enterprise infrastructure, cloud
+and operations across healthcare, genomics, higher education, SaaS, managed services and cloud
+consulting. I lead large teams, and I still build. The projects below show how I think about
+reliability, platform engineering and AI in operations.
 
-Currently serving as **Senior Director of IT Operations at Ambry Genetics (Tempus AI)**, where I lead Infrastructure Engineering, Cloud Engineering, Enterprise Architecture, Data Engineering, End User Computing, and IT Governance teams supporting highly available, HIPAA-regulated environments.
+Currently **Senior Director of IT Operations at Ambry Genetics (Tempus AI)**, leading Infrastructure
+Engineering, Cloud Engineering, Enterprise Architecture, Data Engineering, End User Computing and IT
+Governance for highly available, HIPAA-regulated environments.
 
----
+## Featured projects
 
-## About Me
+| Project | What it does |
+| --- | --- |
+| [slo-kit](https://github.com/mpersonett-cmd/slo-kit) | SLOs as code. Turns a YAML spec into Prometheus multi-window burn-rate alerts, recording rules, Grafana dashboards and error-budget reports. The alert rules are unit-tested with promtool. |
+| [ops-triage-agent](https://github.com/mpersonett-cmd/ops-triage-agent) | LLM triage for platform-support requests, with an evaluation harness. Every change is measured against a labeled dataset, and CI fails if accuracy drops. |
+| [cmdb-as-code](https://github.com/mpersonett-cmd/cmdb-as-code) | A CMDB kept as YAML in git. Validation, dependency graphs, blast-radius analysis and drift detection against Kubernetes and Terraform. |
 
-My career began as a systems administrator and developer, building enterprise applications, databases, and infrastructure platforms. Over the last two decades, I've progressed into executive technology leadership roles while maintaining a strong technical foundation in:
+_These are personal projects, built on my own time with fictional data. They aren't affiliated with
+my employer._
 
-- Enterprise Infrastructure
-- Cloud Architecture
-- Network Engineering
-- Site Reliability Engineering (SRE)
-- Enterprise Architecture
-- Cybersecurity & Compliance
-- DevOps & Infrastructure as Code
-- Data Platforms & Governance
-- AI Enablement & Automation
-- IT Operations Leadership
+## What I work on
 
-I enjoy helping organizations modernize technology platforms, improve operational resilience, and align technology investments with business outcomes.
+- **Reliability and operations:** SRE practices, SLOs and error budgets, incident management,
+  observability, disaster recovery and business continuity.
+- **Cloud and infrastructure:** AWS, Azure, Google Cloud, VMware and hybrid architecture,
+  infrastructure as code, and large-scale modernization.
+- **AI in operations:** LLM assistants that are measured before they're trusted, AI governance, and
+  developer productivity with Claude Code, GitHub Copilot and Microsoft Copilot.
+- **Security and compliance:** HIPAA, PCI-DSS, SOC 2, SOX, identity and access management, and
+  security operations.
+- **Technology leadership:** organizational transformation, roadmaps, architecture governance,
+  budget and portfolio management, vendor partnerships, and mentoring IT leaders.
 
----
-
-## Leadership Areas
-
-### Enterprise Technology Strategy
-- IT organizational transformation
-- Technology roadmaps
-- Governance and architecture review boards
-- Budget and portfolio management
-- Vendor and partner management
-
-### Infrastructure & Cloud
-- AWS
-- Azure
-- Google Cloud
-- VMware
-- Hybrid Cloud Architecture
-- Infrastructure Modernization
-
-### Reliability & Operations
-- SRE practices
-- Incident management
-- Disaster recovery
-- Business continuity
-- Observability platforms
-- Operational excellence
-
-### Security & Compliance
-- HIPAA
-- PCI-DSS
-- SOC 2
-- SOX
-- Identity & Access Management
-- Security Operations
-
-### AI & Automation
-- Microsoft Copilot
-- GitHub Copilot
-- Enterprise AI Governance
-- Automation Strategy
-- Developer Productivity Platforms
-
----
-
-## Career Highlights
+## Career highlights
 
 - Led enterprise AWS migrations involving hundreds of servers and critical business applications.
 - Managed technology organizations with 50+ engineers and operational staff.
 - Directed budgets exceeding $35M annually.
 - Built enterprise observability and SRE programs supporting 99.99% availability.
-- Delivered cloud governance and FinOps initiatives resulting in significant cost savings.
-- Supported healthcare, academic, research, and SaaS environments operating under strict regulatory requirements.
+- Delivered cloud governance and FinOps initiatives with significant cost savings.
 - Led enterprise AI adoption and governance initiatives.
 
----
+I started as a systems administrator and developer, building enterprise applications, databases and
+infrastructure platforms, and I've kept that hands-on foundation through every leadership role since.
 
 ## Certifications
 
@@ -86,37 +52,10 @@ I enjoy helping organizations modernize technology platforms, improve operationa
 - AWS Certified SysOps Administrator
 - AWS Certified Cloud Practitioner
 
----
+## Connect
 
-## Industries
-
-✅ Healthcare  
-✅ Higher Education  
-✅ SaaS  
-✅ Genomics  
-✅ Managed Services  
-✅ Cloud Consulting  
-✅ Enterprise IT  
-
----
-
-## Interests
-
-Outside of work, I'm passionate about:
-
-- Cloud Architecture
-- Emerging AI Technologies
-- Leadership Development
-- Technology Strategy
-- Enterprise Architecture
-- Mentoring IT Leaders
-- Operational Excellence
-
----
-
-## Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/mark-d-personett-ba91364b/
+- LinkedIn: [mark-d-personett](https://www.linkedin.com/in/mark-d-personett-ba91364b/)
 - Email: mpersonett@gmail.com
 
-> Technology should be both innovative and dependable. The best IT organizations enable growth, reduce friction, and create trust through operational excellence.
+> Technology should be both innovative and dependable. The best IT organizations enable growth,
+> reduce friction, and create trust through operational excellence.
